@@ -1,0 +1,145 @@
+/* Importando a fonte Poppins direto no CSS */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+body {
+  background-color: rgb(255, 174, 0);
+  height: 100vh;
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: aliceblue;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 11px 10px rgba(0, 0, 0, 0.507);
+  border: black solid 2px;  
+}
+
+label {
+  padding: 10px;
+  color: #000;
+  font-weight: 600;
+  
+}
+
+input {
+  background-color: rgb(255, 245, 245);
+  border: none;
+  border-radius: 30px;
+  height: 50px;
+  width: 400px;
+  padding: 0 15px;
+  font-size: 16px;
+  color: #000000;
+  outline: none;
+  margin-bottom: 15px;
+  border: black solid 2px;
+}
+
+button {
+  background: #ffd000;
+  color: #000;
+  border: black solid 2px;
+  border-radius: 10px;
+  padding: 12px 50px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #e6be00;
+}
+
+/* Responsividade para telas menores */
+@media (max-width: 500px) {
+  input {
+    width: 90%;
+  }
+}
+
+.lista-container {
+  margin-top: 30px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  width: 90%;
+  max-width: 600px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  border: black solid 2px;  
+  box-shadow: 0 11px 10px rgba(0, 0, 0, 0.507);
+}
+
+.lista-container h2 {
+  margin-bottom: 15px;
+  font-size: 22px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.lista-produtos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.card-produto {
+  background: aliceblue;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: black solid 2px;  
+}
+
+.card-produto span {
+  font-weight: 500;
+}
+
+.card-produto button {
+  background: #ff4d4d;
+  border: none;
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  border: black solid 2px;  
+}
+
+.card-produto button:hover {
+  background: #cc0000;
+}
+
+.acoes {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.acoes button {
+  background: #ffd000;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  border: black solid 2px;  
+}
+
+.acoes button:hover {
+  background: #e6be00;
+}
+
